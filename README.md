@@ -6,12 +6,12 @@ Appcircle Enterprise App Store is your own mobile app store for providing access
 - **Secure Distribution:** Everything you need for secure, streamlined distribution of your in-house apps.
 - **No MDM Required:** Allows distribution of B2B and B2E applications without the need for an MDM solution and enrollment.
 
-Learn more about [Appcircle Enterprise App Store](https://appcircle.io/enterprise-app-store?&utm_source=azure&utm_medium=product&utm_campaign=enterprise_app_store).
+Learn more about [Appcircle Enterprise App Store](https://appcircle.io/enterprise-app-store?utm_source=azure&utm_medium=product&utm_campaign=enterprise_app_store).
 
 ## What Sets Apart Appcircle Enterprise App Store
 
 1. **Direct File Sharing:**
-   - **Skip Traditional Stores:** Share .IPA, APK, or AAB files directly, avoiding the need to wait for Apple App Store or Google Play approvals.
+   - **Skip Traditional Stores:** Distribute iOS (.ipa) and Android (.apk) binaries directly, avoiding the need to wait for Apple App Store or Google Play approvals. Android App Bundles (.aab) can be uploaded, but they are for Google Play submission only and cannot be published to the Beta or Live channel.
 2. **Flexible Sharing Options:**
    - **Beta and Live Channels:** Share your app on the Beta channel for testing new features or identifying bugs, or on the Live channel for stable versions.
    - **Unlisted Publishing:** Publish an app version as unlisted to make it accessible only through a direct link, without appearing in the store's app list.
@@ -25,7 +25,7 @@ Learn more about [Appcircle Enterprise App Store](https://appcircle.io/enterpris
 6. **Streamlined Workflow:**
    - **Seamless Integration:** Integrates smoothly with your existing workflow, making it easy to manage and distribute apps within your organization.
    - **Efficient Management:** Track and manage applications, versions, testers, and teams effectively, ensuring a smooth distribution process.
-7. **Re-Sign and Auto-Resign:**
+7. **Re-sign and Auto Re-sign:**
    - **Update Without Rebuilding:** Re-sign iOS and Android binaries with updated signing identities, manually or automatically, and keep distributing without a new build.
 
 These features make the Appcircle Enterprise App Store a powerful tool for securely and efficiently distributing in-house applications, offering flexibility, enhanced security, and a streamlined workflow.
