@@ -1,6 +1,6 @@
 {
   "manifestVersion": 1,
-  "version": "0.2.2",
+  "version": "0.2.3",
   "publisher": "Appcircle",
   "targets": [
     {
@@ -8,16 +8,18 @@
     }
   ],
   "tags": [
-    "app store",
-    "google play",
-    "Beta Distribution",
+    "Enterprise App Store",
+    "In-house Apps",
     "Mobile",
     "iOS",
     "Android",
     "IPA",
-    "APK/AAB"
+    "APK",
+    "CI/CD",
+    "Continuous Delivery",
+    "App Distribution"
   ],
-  "description": "Appcircle Enterprise App Store is your own mobile app store for providing access to in-house apps with a customizable mobile storefront.",
+  "description": "Upload iOS (.ipa) and Android (.apk) apps from your CI/CD pipeline to Appcircle Enterprise App Store, your private mobile app store for in-house app distribution to employees.",
   "categories": ["Azure Pipelines"],
   "icons": {
     "default": "images/extension-icon.png"
